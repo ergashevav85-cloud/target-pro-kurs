@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Target PRO kursi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{
+  --navy:#101B33; --ink:#101B33; --soft:#46506A; --blue:#2B63E8; --orange:#F5A04A;
+  --bg:#F4F6FB; --card:#FFFFFF; --line:#DDE3F0; --tint:#E6ECFA; --onnavy:#C5CFE8;
+  --display:'Rubik',Arial,sans-serif; --body:'Nunito Sans',Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.eyebrow{font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--blue);margin-bottom:10px}
+h2{font-size:clamp(26px,5vw,38px);font-weight:600;line-height:1.15;margin-bottom:12px}
+.lead{color:var(--soft);max-width:62ch;margin-bottom:28px}
+.btn{display:inline-block;font-family:var(--display);font-weight:500;font-size:17px;text-decoration:none;padding:14px 26px;border-radius:999px;background:var(--orange);color:var(--navy)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.btn.alt{background:transparent;color:#fff;border:1.5px solid #6F86C4}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero{background:var(--navy);color:#fff;padding:64px 0 56px}
+.hero .eyebrow{color:var(--orange)}
+.hero h1{font-size:clamp(34px,8vw,60px);font-weight:600;line-height:1.08;margin-bottom:16px}
+.hero .sub{color:var(--onnavy);font-size:20px;max-width:56ch;margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chips span{background:#1A2A4D;border:1px solid #2A3D6B;color:#fff;padding:8px 16px;border-radius:999px;font-weight:600;font-size:15px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .note{color:var(--onnavy);font-size:15px;margin-top:18px}
+.offer{padding:40px 0 8px}
+.offer .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.offer .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.offer .card.hl{background:var(--blue);border-color:var(--blue);color:#fff}
+.offer h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.offer p{color:var(--soft);font-size:16px}
+.offer .card.hl p{color:#fff}
+.offer .foot{margin-top:14px;color:var(--soft);font-size:16px}
+.who .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.who .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.who h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.who p{color:var(--soft);font-size:16px}
+.stages{background:var(--tint)}
+.stages .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.stages .card{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.stages .num{font-family:var(--display);font-size:14px;font-weight:600;color:var(--blue);margin-bottom:6px}
+.stages h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.stages p{color:var(--soft);font-size:16px}
+.prog details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+.prog summary{cursor:pointer;list-style:none;display:flex;gap:14px;align-items:flex-start;padding:16px 18px;font-family:var(--display);font-weight:500;font-size:18px;line-height:1.3}
+.prog summary::-webkit-details-marker{display:none}
+.prog .n{flex:0 0 auto;min-width:34px;height:34px;border-radius:10px;background:var(--tint);color:var(--blue);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:16px}
+.prog summary::after{content:"+";margin-left:auto;color:var(--blue);font-size:24px;line-height:1}
+.prog details[open] summary::after{content:"−"}
+.prog ul{margin:0;padding:0 18px 18px 66px;color:var(--soft);font-size:16px}
+.prog li{margin:4px 0}
+.incl{background:var(--navy);color:#fff}
+.incl .eyebrow{color:var(--orange)}
+.incl .lead{color:var(--onnavy)}
+.incl .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.incl .card{background:#1A2A4D;border:1px solid #2A3D6B;border-radius:18px;padding:20px}
+.incl h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.incl p{color:var(--onnavy);font-size:16px}
+.after .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;max-width:760px}
+.after h3{font-size:22px;font-weight:600;margin-bottom:8px}
+.after p{color:var(--soft)}
+.after p+p{margin-top:10px}
+.place{background:var(--tint)}
+.place .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;max-width:760px}
+.place h3{font-size:22px;font-weight:600;margin-bottom:6px}
+.place p{color:var(--soft)}
+.place p+p{margin-top:8px}
+.place .btn{margin-top:16px;background:var(--blue);color:#fff}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:0;margin:0;list-style:none}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:s}
+.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-family:var(--display);font-weight:600;margin-bottom:12px}
+.steps h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.steps p{color:var(--soft);font-size:16px}
+.contract{margin-top:20px;background:var(--navy);color:#fff;border-radius:18px;padding:22px}
+.contract h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.contract p{color:var(--onnavy);font-size:16px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 18px;font-family:var(--display);font-weight:500;display:flex;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--blue);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 18px 16px;color:var(--soft);font-size:16px}
+.contact{background:var(--navy);color:#fff;text-align:left}
+.contact .eyebrow{color:var(--orange)}
+.contact h2{color:#fff}
+.contact p{color:var(--onnavy);margin-bottom:20px;max-width:56ch}
+.contact .rows{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;font-size:17px}
+.contact .rows span{background:#1A2A4D;border:1px solid #2A3D6B;border-radius:12px;padding:10px 16px;color:#fff}
+.contact a.ph{color:#fff}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">OFLAYN KURS · TOSHKENT</p>
+    <h1>Target PRO: Meta reklamasini noldan professionalgacha</h1>
+    <p class="sub">Facebook va Instagram reklamasini 14 ta amaliy darsda oʻz akkauntingizda oʻrganasiz va birinchi mijoz bilan real ish qilasiz.</p>
+    <div class="chips">
+      <span>Yanvar oyida boshlanadi</span>
+      <span>14 dars × 2 soat</span>
+      <span>10 kishilik guruh</span>
+      <span>Qabul 31-dekabrgacha</span>
+    </div>
+    <div class="ctas">
+      <a class="btn" href="https://t.me/ergashevav">Telegramda joy band qilish</a>
+      <a class="btn alt" href="#dasturi">Dars ketma-ketligi</a>
+    </div>
+    <p class="note">Yanvar oyidagi Target PRO kursiga qabul ochiq. Oʻrinlar soni 10 ta bilan cheklangan.</p>
+  </div>
+</header>
+
+<section class="offer" aria-labelledby="offer-h">
+  <div class="wrap">
+    <p class="eyebrow">CHEGIRMALAR</p>
+    <h2 id="offer-h">Erta qaror qilganlarga chegirma</h2>
+    <div class="grid">
+      <div class="card hl"><h3>4 kun ichida joy band qiling</h3><p>Uchrashuvdan keyin 4 kun ichida joyingizni band qilsangiz, chegirma beriladi.</p></div>
+      <div class="card"><h3>Doʻstingiz bilan keling</h3><p>Oʻzingiz bilan 1 ta doʻstingizni taklif qilsangiz, qoʻshimcha chegirma beriladi.</p></div>
+    </div>
+    <p class="foot">Narx va chegirma miqdori uchrashuvda, kurs sizga mos kelishini birga koʻrib chiqqandan keyin aytiladi.</p>
+  </div>
+</section>
+
+<section class="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <p class="eyebrow">KIMLAR UCHUN</p>
+    <h2 id="who-h">Kurs sizga mos, agar siz:</h2>
+    <p class="lead">Kurs noldan boshlanadi: oldindan tajriba shart emas.</p>
+    <div class="grid">
+      <div class="card"><h3>Yangi kasb izlayapsiz</h3><p>Targetologiyani tizimli oʻrganib, mijoz bilan ishlashni boshlamoqchisiz.</p></div>
+      <div class="card"><h3>Oʻz biznesingiz bor</h3><p>Reklamani boshqalarga bogʻlanib qolmasdan oʻzingiz tushunib yurgizmoqchisiz.</p></div>
+      <div class="card"><h3>Biroz bilasiz</h3><p>Reklama sinab koʻrgansiz, lekin natija beqaror: tahlil, retargeting va lead tizimini chuqurroq oʻrganmoqchisiz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="stages" aria-labelledby="stages-h">
+  <div class="wrap">
+    <p class="eyebrow">KURS XARITASI</p>
+    <h2 id="stages-h">4 bosqich, 14 dars</h2>
+    <p class="lead">Har bosqich oldingisiga tayanadi: avval asos, keyin birinchi reklama va mijoz, keyin tahlil, oxirida avtomatlashtirish.</p>
+    <div class="grid">
+      <div class="card"><p class="num">1–3-DARSLAR</p><h3>Asos</h3><p>Meta ekotizimi, akkaunt xavfsizligi, Facebook sahifa, Instagram ulash, Business Manager, reklama akkaunti.</p></div>
+      <div class="card"><p class="num">4–7-DARSLAR</p><h3>Birinchi reklama va mijoz</h3><p>Maqsadlar, atamalar, kampaniyani sozlash, strategiya, AI bilan ssenariy, oddiy montaj, birinchi mijoz.</p></div>
+      <div class="card"><p class="num">8–11-DARSLAR</p><h3>Tahlil va chuqurlashish</h3><p>Xabar reklamasi, natijalar tahlili, muammolarni bartaraf etish, retargeting, lead maqsadi.</p></div>
+      <div class="card"><p class="num">12–14-DARSLAR</p><h3>Avtomatlashtirish va ish</h3><p>Make.com va Telegram, video amaliyoti, mijoz bilan shartnoma, narx belgilash, yakuniy himoya.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="prog" id="dasturi" aria-labelledby="prog-h">
+  <div class="wrap">
+    <p class="eyebrow">DARSLAR</p>
+    <h2 id="prog-h">14 darslik ketma-ketlik</h2>
+    <p class="lead">Har darsni bosib, ichidagi boʻlaklarni koʻring. Har darsda oʻz akkauntingizda amaliyot qilasiz.</p>
+
+    <details open><summary><span class="n">1</span>Kirish, Meta ekotizimi va akkaunt xavfsizligi</summary>
+      <ul><li>Kurs jarayoni, qoidalar va natija</li><li>Target nima va Meta reklamasi qanday ishlaydi</li><li>Parol, 2 bosqichli tasdiqlash, zaxira kodlar</li><li>Kitobcha, yopiq guruh, uyga vazifa</li></ul></details>
+    <details><summary><span class="n">2</span>Facebook sahifa va Instagramni ulash</summary>
+      <ul><li>Biznes sahifa ochish va sozlash</li><li>Instagram akkauntni ulash (Accounts Center)</li><li>Cheklovlar va ularni rasmiy yoʻllar bilan hal qilish</li></ul></details>
+    <details><summary><span class="n">3</span>Business Manager, reklama akkaunti, ilovalar, xavflar</summary>
+      <ul><li>Business Manager va reklama akkauntini ochish</li><li>Toʻlov usulini ulash</li><li>Akkauntni bloklanishdan saqlash va xavfli ilovalar</li></ul></details>
+    <details><summary><span class="n">4</span>Maqsadlar, atamalar, CBO va ABO, 1-maqsad reklamasi</summary>
+      <ul><li>Reklama maqsadlari va asosiy atamalar</li><li>Kampaniya tuzilmasi, CBO va ABO</li><li>Birinchi maqsad boʻyicha reklamani sozlash</li></ul></details>
+    <details><summary><span class="n">5</span>2-maqsad: sozlash, tahlil, byudjet</summary>
+      <ul><li>Ikkinchi maqsad boʻyicha kampaniya</li><li>Natijani oʻqish va tahlil qilish</li><li>Byudjetni boshqarish</li></ul></details>
+    <details><summary><span class="n">6</span>Strategiya, vizual, AI ssenariy, oddiy montaj</summary>
+      <ul><li>Target strategiyalari</li><li>AI yordamida gʻoya va ssenariy yozish</li><li>Oddiy video montaj, murakkabroqlari uchun tayyor videolar</li></ul></details>
+    <details><summary><span class="n">7</span>Birinchi mijoz topish va sotuv asoslari</summary>
+      <ul><li>Birinchi mijozni topish yoʻllari</li><li>Mijoz oʻz Business Manager’ida va oʻz kartasi bilan ishlashi</li><li>Yozma kelishuv</li></ul></details>
+    <details><summary><span class="n">8</span>3-maqsad: xabar va SMS reklamasi</summary>
+      <ul><li>Xabar yozdirishga qaratilgan reklama</li><li>Kelgan xabarlarni boshqarish</li></ul></details>
+    <details><summary><span class="n">9</span>Tahlil, sozlamalar, Business Manager koʻchirish</summary>
+      <ul><li>Natijalar tahlili va sozlamalar</li><li>Business Manager’ni koʻchirish</li><li>Mijoz xabarlariga javob berish</li></ul></details>
+    <details><summary><span class="n">10</span>Muammolar va retargeting (1-qism)</summary>
+      <ul><li>Targetdagi keng tarqalgan muammolar va yechimlar</li><li>Retargeting asoslari</li></ul></details>
+    <details><summary><span class="n">11</span>Lead maqsadi</summary>
+      <ul><li>Lead forma reklamasi</li><li>Qaysi auditoriyada lead narxi qancha tushishini tahlil qilish</li></ul></details>
+    <details><summary><span class="n">12</span>Make.com va Telegram</summary>
+      <ul><li>Leadlarni Telegramga avtomatik olib oʻtish</li><li>CRM kerak emas: oddiy va tez tizim</li></ul></details>
+    <details><summary><span class="n">13</span>Retargeting (2-qism), oʻquvchilar reklamalari, video amaliyoti</summary>
+      <ul><li>Chuqur retargeting</li><li>Oʻquvchilar reklamalarini birga tahlil qilish</li><li>CapCut, VN va AI bilan video amaliyoti</li></ul></details>
+    <details><summary><span class="n">14</span>Shartnoma, narx, mijozni ishontirish, yakuniy himoya</summary>
+      <ul><li>Mijoz bilan shartnoma va narx belgilash</li><li>Koʻndirish va uzoq muddatli mijoz bilan ishlash</li><li>Yakuniy loyiha himoyasi</li></ul></details>
+  </div>
+</section>
+
+<section class="incl" aria-labelledby="incl-h">
+  <div class="wrap">
+    <p class="eyebrow">KURS ICHIDA</p>
+    <h2 id="incl-h">Siz nimalarga ega boʻlasiz</h2>
+    <p class="lead">Faqat dars emas: kursdan keyin ham ishlaydigan material va qoʻllab-quvvatlash.</p>
+    <div class="grid">
+      <div class="card"><h3>14 dars × 2 soat</h3><p>Har darsda oʻz akkauntingizda amaliyot, ketma-ket va tushunarli.</p></div>
+      <div class="card"><h3>Maxsus kitobcha</h3><p>Mavzular, dars rejasi, mashgʻulotlar va amaliyotlar bir joyda.</p></div>
+      <div class="card"><h3>Yopiq Telegram guruh</h3><p>Har dars uchun va turli holat va keyslar uchun videolar.</p></div>
+      <div class="card"><h3>Yordamchi oʻqituvchi</h3><p>Amaliyot paytida har kimga yordam beradi va guruhdagi savollarga javob beradi.</p></div>
+      <div class="card"><h3>Target fishkalari</h3><p>Tajribada topilgan usullar: strategiyalar, muammolar bazasi, auditoriya natijalari jadvali.</p></div>
+      <div class="card"><h3>Leadlarni Telegramga olib oʻtish</h3><p>Make.com orqali ariza avtomatik Telegramga tushadigan tizimni oʻzingiz sozlaysiz.</p></div>
+      <div class="card"><h3>Sodda ssenariy va video</h3><p>AI bilan gʻoya va ssenariy, oddiy montaj, murakkablari uchun tayyor videolar.</p></div>
+      <div class="card"><h3>6 oy guruh</h3><p>Guruhdan 6 oygacha foydalanasiz va savol boʻlsa Telegramda aloqadasiz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="after" aria-labelledby="after-h">
+  <div class="wrap">
+    <p class="eyebrow">KURSDAN KEYIN</p>
+    <h2 id="after-h">Konsultatsiyalar va sertifikat</h2>
+    <div class="box">
+      <h3>Oʻqituvchi bilan 2 ta konsultatsiya</h3>
+      <p>Kursdan keyin oʻqituvchi bilan 2 ta konsultatsiya majburiy, chunki keyingi faoliyatingiz oʻqituvchi uchun ham muhim.</p>
+      <p>Kursni oʻz kuchingiz bilan yaxshi tamomlasangiz, jamoada olib qolinasiz.</p>
+    </div>
+    <div class="box" style="margin-top:14px">
+      <h3>Sertifikat</h3>
+      <p>Kursni tugatganingiz haqida sertifikat beriladi. Bu muallif sertifikati, davlat hujjati emas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="place" aria-labelledby="place-h">
+  <div class="wrap">
+    <p class="eyebrow">JOYLASHUV VA VAQT</p>
+    <h2 id="place-h">Darslar qayerda va qachon</h2>
+    <div class="box">
+      <h3>Impact Meeting Room, Toshkent</h3>
+      <p>Yakkasaroy tumani, Bogʻibustan koʻchasi, 186.</p>
+      <p>Dars kunlari va vaqti guruh shakllangandan keyin, oʻquvchilar bilan kelishib rejalashtiriladi.</p>
+      <a class="btn" href="https://yandex.com/maps/?text=Impact%20Technology%20Hub%20Bogibustan%20186%20Tashkent">Xaritada koʻrish</a>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="steps-h">
+  <div class="wrap">
+    <p class="eyebrow">QABUL</p>
+    <h2 id="steps-h">Qanday qabul qilinasiz</h2>
+    <ol class="steps">
+      <li><h3>Uchrashuv</h3><p>Maqsadingiz va holatingizni gaplashamiz, kurs sizga mosligini birga koʻramiz.</p></li>
+      <li><h3>Joyni band qilish</h3><p>Joyingiz band qilinadi va chegirma shartlari tasdiqlanadi.</p></li>
+      <li><h3>Shartnoma</h3><p>Shartlar bilan tanishib chiqib, shartnoma imzolanadi.</p></li>
+      <li><h3>Toʻlov</h3><p>Toʻlov shartlari shartnomada yozilganidek amalga oshiriladi.</p></li>
+    </ol>
+    <div class="contract">
+      <h3>Hammasi shartnoma asosida</h3>
+      <p>Oʻqish shartlari, toʻlov, qaytarish qoidalari va ikki tomonning majburiyatlari yozma shartnomada belgilanadi. Imzolashdan oldin shartnoma bilan tanishib chiqasiz.</p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <p class="eyebrow">SAVOLLAR</p>
+    <h2 id="faq-h">Koʻp beriladigan savollar</h2>
+    <details><summary>Boshlangʻichman, uddalay olamanmi?</summary><p>Kurs noldan boshlanadi. Birinchi dars akkaunt xavfsizligi bilan boshlanadi, har darsda oʻz akkauntingizda ishlaysiz, yordamchi oʻqituvchi yoningizda.</p></details>
+    <details><summary>Narx qancha?</summary><p>Narx uchrashuvda aytiladi: avval maqsadingizni eshitaman, keyin kurs sizga mosligini koʻramiz. 4 kun ichida joyni band qilsangiz va doʻstingizni taklif qilsangiz, chegirma bor.</p></details>
+    <details><summary>Qanday uskuna kerak?</summary><p>1-darsda telefon bilan ham ishlash mumkin. 2-darsdan boshlab noutbuk kerak boʻladi.</p></details>
+    <details><summary>Joyni band qilgandan keyin pul qaytadimi?</summary><p>Qaytarish qoidalari oldindan shartnomada aniq yoziladi. Imzolashdan oldin ular bilan tanishib chiqasiz.</p></details>
+    <details><summary>Vaqt yetarlimi?</summary><p>14 dars, har biri 2 soat, qoʻshimcha uyga vazifalar. Dars kunlari guruh shakllangandan keyin hamma bilan kelishib belgilanadi.</p></details>
+    <details><summary>Kursdan keyin nima boʻladi?</summary><p>Yopiq guruhdan 6 oygacha foydalanasiz va oʻqituvchi bilan 2 ta konsultatsiya oʻtkazasiz.</p></details>
+  </div>
+</section>
+
+<footer class="contact">
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">ALOQA</p>
+      <h2>Joyingizni hozir band qiling</h2>
+      <p>Telegramga yozing: uchrashuv vaqtini kelishib olamiz. Oʻrinlar soni 10 ta bilan cheklangan, qabul 31-dekabrgacha.</p>
+      <a class="btn" href="https://t.me/ergashevav">Telegram: @ergashevav</a>
+      <div class="rows"><span>Telefon: <a class="ph" href="tel:+998507233407">+998 50 723 34 07</a></span></div>
+    </div>
+  </section>
+</footer>
+
+</body>
+</html>
